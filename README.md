@@ -7,7 +7,7 @@ Grava o aplicativo da pesquisa no Galaxy Tab E (SM-T560) já preparado. Um arqui
 **[Baixar o instalador do Posto Estrela Guia](../../releases/latest/download/Instalador-Estrela-Guia.exe)** (tem também o botão Modo Download)
 
 
-1. No tablet, ligue a Depuração USB. A bateria precisa ter pelo menos 25%.
+1. No tablet, ligue a Depuração USB.
 2. Ligue o cabo USB no PC e abra o instalador.
 3. Digite a senha do instalador e clique em **Gravar no tablet**.
 4. Se o tablet perguntar sobre a depuração, marque "Sempre permitir" e toque em OK.
